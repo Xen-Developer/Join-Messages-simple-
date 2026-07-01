@@ -1,0 +1,8 @@
+# JoinMessages configuration
+# Placeholders: %player% %displayname% %joins% %world%
+# If PlaceholderAPI is installed, any %papi_...% placeholder also works.
+
+messages:
+  first-join: "&6&l* &eWelcome %player% to the server for the first time! &6&l*"
+  join: "&a&l+ &f%player% &7joined &8(&7join #%joins%&8)"
+  quit: "&c&l- &f%player% &7left the game"

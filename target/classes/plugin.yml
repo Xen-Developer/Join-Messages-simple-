@@ -1,0 +1,7 @@
+name: JoinMessages
+version: '${project.version}'
+main: com.xen.joinmessages.JoinMessages
+api-version: '1.20'
+author: salah eldin mohamed - xen_
+description: Custom join/leave messages with PlaceholderAPI support.
+softdepend: [PlaceholderAPI]

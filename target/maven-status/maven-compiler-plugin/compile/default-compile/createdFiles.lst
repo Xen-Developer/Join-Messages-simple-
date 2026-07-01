@@ -1,0 +1,5 @@
+com/xen/joinmessages/expansion/JoinMessagesExpansion.class
+com/xen/joinmessages/manager/StatsManager.class
+com/xen/joinmessages/listener/PlayerConnectionListener.class
+com/xen/joinmessages/manager/MessageManager.class
+com/xen/joinmessages/JoinMessages.class
